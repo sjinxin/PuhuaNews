@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">葡萄牙绿色能源</title>
+  <desc id="desc">以葡萄牙海岸、太阳能板和风力发电机为主题的新闻插画</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#b9d1df"/>
+      <stop offset="1" stop-color="#f2e7d2"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#4f8094"/>
+      <stop offset="1" stop-color="#17445d"/>
+    </linearGradient>
+    <linearGradient id="land" x2="0" y2="1">
+      <stop stop-color="#b8b68c"/>
+      <stop offset="1" stop-color="#6f806a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <circle cx="934" cy="145" r="67" fill="#f3c878" opacity=".92"/>
+  <path d="M0 335 Q190 275 360 340T720 325T1200 320V675H0Z" fill="url(#sea)"/>
+  <path d="M0 408 Q155 373 326 404T660 385T1010 400T1200 375V675H0Z" fill="#8cafb5" opacity=".55"/>
+  <path d="M0 483 Q150 421 309 455T650 432T965 459T1200 423V675H0Z" fill="url(#land)"/>
+  <path d="M0 532 Q215 483 407 520T770 491T1200 520V675H0Z" fill="#546d61"/>
+  <g fill="#e9dcc2" opacity=".9">
+    <path d="M90 424h95v62H90zM119 387h39v37h-39zM208 438h93v45h-93zM232 405h36v33h-36z"/>
+    <path d="M339 465h81v48h-81zM358 438h38v27h-38z"/>
+  </g>
+  <g stroke="#f4f4ed" stroke-width="8" stroke-linecap="round">
+    <path d="M823 220v246M823 220l-75-45M823 220l71-51M823 220l5 86"/>
+    <path d="M1041 270v221M1041 270l-67-40M1041 270l64-45M1041 270l5 77"/>
+  </g>
+  <g fill="#dce8e7" stroke="#385b67" stroke-width="4">
+    <path d="M457 524l221-27 53 89-234 34z"/>
+    <path d="M496 522l36 91M551 515l39 91M607 508l40 91M464 558l249-31M477 586l251-31" fill="none"/>
+  </g>
+  <path d="M0 634 Q259 598 490 628T958 612T1200 623V675H0Z" fill="#203f46" opacity=".72"/>
+  <text x="54" y="82" fill="#0b2545" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="4">PUHUA NEWS  /  PORTUGAL</text>
+</svg>
