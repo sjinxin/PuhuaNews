@@ -23,8 +23,7 @@ img { display: block; max-width: 100%; }
 
 .masthead { min-height: 102px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .brand { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 5px; }
-.brand-name { color: var(--navy); font-size: 30px; font-weight: 850; letter-spacing: .045em; line-height: 1; }
-.brand-name span { color: var(--red); }
+.brand-logo { display: block; width: 220px; height: auto; background: #fff; }
 .brand-slogan { color: #4a5159; font-size: 13px; letter-spacing: .1em; }
 .brand-slogan i { color: var(--red); font-style: normal; }
 .edition { margin: 0; color: var(--muted); font-size: 13px; }
@@ -74,7 +73,7 @@ img { display: block; max-width: 100%; }
 
 .site-footer { margin-top: 38px; color: #e8edf2; background: var(--navy); }
 .footer-grid { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: 36px; padding-block: 30px; }
-.footer-brand .brand-name { color: #fff; font-size: 23px; }
+.footer-brand .brand-logo { width: 174px; }
 .footer-brand p, .footer-grid p { margin: 9px 0 0; color: #c4cfda; font-size: 12px; line-height: 1.7; }
 .footer-grid h2 { margin: 0 0 9px; color: #fff; font-size: 13px; }
 .footer-grid a { color: #fff; text-decoration: underline; text-decoration-color: #718499; text-underline-offset: 3px; }
@@ -101,7 +100,7 @@ img { display: block; max-width: 100%; }
 @media (max-width: 760px) {
   .wrap { width: min(100% - 32px, 620px); }
   .masthead { min-height: 88px; }
-  .brand-name { font-size: 26px; }
+  .brand-logo { width: 200px; }
   .brand-slogan { font-size: 11px; letter-spacing: .04em; }
   .edition { font-size: 11px; text-align: right; }
   .nav-inner { width: 100%; padding-inline: 8px; }
@@ -124,7 +123,7 @@ img { display: block; max-width: 100%; }
 @media (max-width: 430px) {
   .wrap { width: calc(100% - 28px); }
   .masthead { gap: 10px; }
-  .brand-name { font-size: 23px; }
+  .brand-logo { width: 180px; }
   .brand-slogan { font-size: 10px; }
   .edition { max-width: 83px; line-height: 1.5; }
   .story-grid { grid-template-columns: 1fr; gap: 20px; }
