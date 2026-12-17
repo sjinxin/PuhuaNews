@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">广交会与广东制造</title>
+  <desc id="desc">展馆、模块化房屋与国际采购合作的主题插画</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#e8eef2"/>
+      <stop offset="1" stop-color="#c5d6df"/>
+    </linearGradient>
+    <linearGradient id="hall" x2="0" y2="1">
+      <stop stop-color="#f8fafb"/>
+      <stop offset="1" stop-color="#c7d2d7"/>
+    </linearGradient>
+    <linearGradient id="floor" x2="0" y2="1">
+      <stop stop-color="#68899a"/>
+      <stop offset="1" stop-color="#25465b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <path d="M0 449h1200v226H0z" fill="url(#floor)"/>
+  <path d="M80 194h1040l-78 269H146z" fill="url(#hall)" stroke="#506b7a" stroke-width="8"/>
+  <path d="M160 235h877v195H160z" fill="#b9d1da" stroke="#607d8b" stroke-width="6"/>
+  <path d="M160 235l205 195m0-195L160 430m205-195 205 195m0-195L365 430m205-195 205 195m0-195L570 430m205-195 205 195m0-195L775 430" fill="none" stroke="#edf4f6" stroke-width="6" opacity=".85"/>
+  <path d="M0 471h1200v21H0z" fill="#c1121f"/>
+  <g transform="translate(270 336)">
+    <path d="M0 70l137-79 137 79v111H0z" fill="#f3f0e9" stroke="#0b2545" stroke-width="8"/>
+    <path d="M35 88h61v93H35zm102-35h91v128h-91z" fill="#6c9bb2" stroke="#0b2545" stroke-width="7"/>
+    <path d="M0 70l137-79 137 79" fill="none" stroke="#c1121f" stroke-width="12"/>
+  </g>
+  <g stroke="#0b2545" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="650" cy="374" r="25" fill="#d2a27d"/>
+    <path d="M650 402v82m0-54-36 37m36-37 34 31m-34 23-26 48m26-48 30 47" fill="none"/>
+    <circle cx="760" cy="390" r="23" fill="#c78f6c"/>
+    <path d="M760 415v70m0-46-34 33m34-33 34 29m-34 17-22 46m22-46 28 44" fill="none"/>
+    <circle cx="868" cy="374" r="25" fill="#e0b08a"/>
+    <path d="M868 402v82m0-54-36 37m36-37 34 31m-34 23-26 48m26-48 30 47" fill="none"/>
+  </g>
+  <g fill="#c1121f">
+    <path d="M0 0h1200v92H0z"/>
+  </g>
+  <text x="54" y="61" fill="#fff" font-family="Arial, sans-serif" font-size="29" font-weight="700" letter-spacing="3">PUHUA NEWS  /  APEC TRADE</text>
+  <text x="870" y="625" fill="#fff" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="2">GUANGDONG · CANTON FAIR</text>
+</svg>
